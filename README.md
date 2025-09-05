@@ -1,1 +1,3 @@
-# Acrome_Joint_BLDC_Driver_Cpp
+# Acrome Joint BLDC Driver Cpp Library (`Acrome_Joint_BLDC_Driver_Cpp`)
+
+The `Acrome_Joint_BLDC_Driver_Cpp` is a specialized C++ library designed strictly for communication between a master device and slave devices. It is structured as an Arduino library to enable a **master**, such as an Arduino, to communicate with **slave** Acrome Joint BLDC Driver boards over the industrial-standard **RS485** bus. Its exclusive purpose is to provide a clean and simple interface for the master device to send commands to and read sensor data (like position, current, etc.) from the slave driver boards, where all control logic is independently executed.
